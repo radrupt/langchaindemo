@@ -20,6 +20,8 @@
   - Demonstrated to users independently
 -->
 
+**Constitution Alignment**: Every story MUST capture (a) automated test coverage it will add, (b) UX acceptance criteria referencing shared components/tokens and accessibility expectations, and (c) measurable performance budgets (latency, throughput, memory) plus the observability signals that will verify them.
+
 ### User Story 1 - [Brief Title] (Priority: P1)
 
 [Describe this user journey in plain language]
@@ -94,6 +96,13 @@
 
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
 - **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+
+### Quality, Testing, and Performance Guardrails
+
+- **QT-001**: Define the Red-Green-Refactor test plan (unit, integration, contract, regression) needed to cover this feature with ≥90% line coverage on touched code.  
+- **QT-002**: Document linting/static analysis/layering rules the implementation MUST follow to remain compliant with the Code Quality principle.  
+- **QT-003**: List UX reuse requirements (design tokens, components, copy) and accessibility verification steps for this feature.  
+- **QT-004**: Specify concrete latency/throughput/memory budgets, the telemetry required to measure them, and the CI or load tests that will enforce the budgets.
 
 ### Key Entities *(include if feature involves data)*
 

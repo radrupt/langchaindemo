@@ -31,7 +31,10 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **Code Quality Is Enforced**: Define architectural boundaries for this feature, list lint/static-analysis configurations that will guard them, and confirm reviewers who will own adherence. Plans lacking these details cannot proceed.  
+- **Testing Standards Are Non-Negotiable**: Document the unit, integration, contract, and performance tests that will be created, along with the target ≥90% coverage for touched code. Identify how Red-Green-Refactor will be applied during implementation.  
+- **User Experience Consistency**: Capture UX acceptance criteria (layout, interaction, tone, accessibility) for each user story, referencing the shared design tokens/components that will be reused. Missing UX criteria blocks research.  
+- **Performance Budgets Are Owned**: Establish latency, throughput, and memory budgets plus the instrumentation required to observe them. Plans must note how CI performance checks will enforce the budgets.
 
 ## Project Structure
 
